@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Flex container holding the three profile cards */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+    border: 1.5px solid #333;
+    background-color: #ffffff;
+}
+
+/* Individual profile card */
+.card {
+    background-color: #ffffff;
+    width: 210px;
+    padding: 25px 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Circular initials avatar */
+.avatar {
+    width: 65px;
+    height: 65px;
+    background-color: #007bff;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px auto;
+}
+
+.card h2 {
+    font-size: 18px;
+    color: #111111;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 4px;
+}
+body { flex-direction: column; }
+.container { margin: auto 12px; }
